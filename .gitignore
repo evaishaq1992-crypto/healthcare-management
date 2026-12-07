@@ -6,10 +6,11 @@ node_modules/
 dist/
 build/
 
-# Environment variables
+# Environment variables (SENSITIVE!)
 .env
 .env.local
 .env.production
+*.env
 
 # Database
 *.db
@@ -30,6 +31,18 @@ Thumbs.db
 # Temporary
 *.tmp
 *.swp
+
+# Setup files (purane)
+setup*.js
+FINAL_SETUP.js
+SETUP_KEY.js
+QUICK_FIX.js
+DOCKER_FIX*.js
+SINGLE_PORT.js
+FIX_PORT.js
+CLEANUP.js
 EOF
 
-echo "✅ .gitignore created"
+git add .gitignore
+git commit -m "Update .gitignore to block .env files"
+git push
